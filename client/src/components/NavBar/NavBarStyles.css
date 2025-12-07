@@ -1,0 +1,198 @@
+.custom-navbar {
+    background-color: #222;
+}
+
+.custom-container {
+    max-width: 1500px;
+}
+
+.brand-logo {
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 2.1rem;
+    padding: 0;
+}
+
+.brand-logo .red-text {
+    color: rgba(255, 0, 0, 1);
+}
+
+.brand-logo .white-text {
+    color: rgba(255, 255, 255, 1);
+}
+
+.search-form {
+    display: flex;
+    width: 100%;
+}
+
+.search-form input {
+    flex: 1;
+    margin-right: 0.5rem;
+    height: 40px;
+    padding: 0 0.75rem;
+    border-radius: 8px 0 0 8px;
+}
+
+.search-form input:focus {
+    outline: none;
+    box-shadow: none;
+    border-color: dodgerblue;
+}
+
+
+.search-form button {
+    height: 40px;
+    border-radius: 0 8px 8px 0;
+    padding: 0 1rem;
+}
+
+.search-container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    z-index: 1000;
+}
+
+.suggestions-list {
+    position: absolute;
+    top: 115%;
+    left: 0;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    max-height: none;
+    overflow-y: hidden;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.suggestion-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.suggestion-item:hover {
+    background-color: #f0f0f0;
+}
+
+.suggestion-left {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.suggestion-image {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.suggestion-name {
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.suggestion-price {
+    font-weight: bold;
+    color: black;
+    flex-shrink: 0;
+}
+
+.loading-spinner {
+    position: absolute;
+    top: 50%;
+    right: 40px;
+    transform: translateY(-50%);
+    width: 16px;
+    height: 16px;
+    border: 2px solid #ccc;
+    border-top: 2px solid #0d6efd;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: translateY(-50%) rotate(0deg); }
+    100% { transform: translateY(-50%) rotate(360deg); }
+}
+
+.icon-button {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: transparent;
+    padding: 5px 10px;
+    transition: background 0.2s ease-in-out;
+}
+
+.icon-button:hover {
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.icon-button span {
+    text-decoration: none;
+    font-size: 1rem;
+    color: white;
+    font-weight: bold;
+}
+
+.logout-button {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    background-color: transparent;
+    color: rgba(255, 0, 0, 1);
+    padding: 0.5rem;
+}
+
+.logout-icon {
+    margin-right: 10px;
+    font-size: 1.5rem;
+}
+
+.logout-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.login-button {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: transparent;
+    padding: 5px 10px;
+    transition: background 0.2s ease-in-out;
+}
+
+.login-button:hover {
+    text-decoration: none;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.login-button span {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: white;
+    font-weight: bold;
+}

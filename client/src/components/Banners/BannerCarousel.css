@@ -1,0 +1,13 @@
+.carousel img {
+    border-radius: 15px;
+    object-fit: cover;
+    width: 100%;
+    height: 450px;
+    transition: max-height 0.5s ease, width 0.5s ease;
+}
+
+@media (max-width: 768px) {
+    .carousel img {
+        height: 200px;
+    }
+}

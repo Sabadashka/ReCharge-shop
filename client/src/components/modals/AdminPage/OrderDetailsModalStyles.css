@@ -1,0 +1,42 @@
+.fancy-tabs .nav-item {
+    margin-right: 12px;
+}
+
+.fancy-tabs .nav-link {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    background-color: transparent;
+    color: #6c757d;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.fancy-tabs .nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #007bff;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s ease;
+}
+
+.fancy-tabs .nav-link:hover {
+    color: #495057;
+}
+
+.fancy-tabs .nav-link.active {
+    color: #007bff;
+    font-weight: 600;
+    transform: scale(1.05);
+}
+
+.fancy-tabs .nav-link.active::after {
+    transform: scaleX(1);
+    transform-origin: bottom left;
+}

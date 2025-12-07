@@ -1,0 +1,18 @@
+export const ADMIN_ROUTE = '/profile/admin'
+export const LOGIN_ROUTE = '/login'
+export const REGISTRATION_ROUTE = '/registration'
+export const SHOP_ROUTE = '/'
+export const BASKET_ROUTE = '/profile/basket'
+export const DEVICE_ROUTE = '/device'
+export const DEVICE_RATING_ROUTE = '/rating'
+export const USER_PROFILE_ROUTE = '/profile/user-info'
+export const USER_ORDERS_ROUTE = '/profile/my-orders'
+export const USER_WISHLIST_ROUTE = '/profile/my-wishlists'
+export const TYPE_ROUTE = '/type'
+export const SEARCH_ROUTE = '/search'
+export const PAYMENT_ROUTE = '/success'
+export const COMPARE_PRODUCTS_ROUTE = '/compare-products'
+
+// Footer
+export const ABOUT_US_ROUTE = '/about-us'
+export const CONTACT_ROUTE = '/contact'

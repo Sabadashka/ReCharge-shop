@@ -1,0 +1,19 @@
+.app-wrapper {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-wrapper {
+    flex-grow: 1;
+}
+
+footer {
+    margin-top: auto;
+    padding: 20px 0;
+    background-color: #222;
+    color: white;
+    width: 100%;
+    text-align: center;
+}
+
